@@ -1,0 +1,6 @@
+client_secret.json
+token.json
+a_transferer/
+takeout_extrait/
+__pycache__/
+.pytest_cache/
